@@ -16,6 +16,11 @@ html {
     scroll-behavior: smooth;
 }
 
+html:has(dialog[open]) {
+    overflow: hidden;
+    padding-right: var(--scrollbar-width, 0px);
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -115,7 +120,6 @@ nav>ul>li {
 section {
     margin-bottom: 50px;
     padding-top: 60px;
-
 }
 
 section>h2 {
@@ -147,8 +151,56 @@ section>img {
     transition: all 0.3s;
 }
 
-section img:hover {
+section img:not(dialog img):hover {
     transform: scale(1.03);
+}
+
+.divbox {
+    border-radius: 4px;
+}
+
+dialog {
+    padding: 0;
+    border: none;
+    overflow: hidden;
+    background: transparent;
+    margin: auto;
+    border-radius: 5px;
+    outline: none;
+}
+
+dialog img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 85vw;
+    max-height: 85vh;
+    object-fit: contain;
+}
+
+#videoPopup iframe {
+    display: block;
+    width: min(90vw, 160vh);
+    aspect-ratio: 16 / 9;
+    height: auto;
+    border: none;
+    border-radius: 4px;
+}
+
+.video-close {
+    position: absolute;
+    top: 40px;
+    right: 24px;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 36px;
+    cursor: pointer;
+    z-index: 10;
+}
+
+dialog::backdrop {
+    background: rgba(0, 0, 0, 0.8);
 }
 
 .more-button-wrap {
