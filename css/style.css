@@ -178,7 +178,7 @@ dialog img {
     object-fit: contain;
 }
 
-#videoPopup iframe {
+.videoPopup iframe {
     display: block;
     width: min(90vw, 160vh);
     aspect-ratio: 16 / 9;
@@ -197,6 +197,7 @@ dialog img {
     font-size: 36px;
     cursor: pointer;
     z-index: 10;
+    pointer-events: auto;
 }
 
 dialog::backdrop {

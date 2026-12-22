@@ -6,22 +6,28 @@ document.addEventListener('scroll', function () {
     }
 })
 
-const videoDialog = document.querySelector("#videoPopup");
-const videoFrame = videoDialog.querySelector("iframe");
+// 영상 팝업 열기
+function openVideoPopup(element) {
+    const dialog = element.nextElementSibling;
+    const iframe = dialog.querySelector("iframe");
 
-function openVideoPopup() {
-    videoFrame.src = videoFrame.dataset.src;
-    videoDialog.showModal();
+    iframe.src = iframe.dataset.src;
+    dialog.showModal();
 }
 
-function closeVideoPopup() {
-    videoDialog.close();
+// 영상 팝업 닫기
+function closeVideoPopup(element) {
+    element.closest("dialog").close();
 }
 
-videoDialog.addEventListener("close", () => {
-    videoFrame.src = "";
+// 팝업이 닫히면 영상 재생 중지
+document.querySelectorAll(".videoPopup").forEach(dialog => {
+    dialog.addEventListener("close", () => {
+        dialog.querySelector("iframe").src = "about:blank";
+    });
 });
 
+// 기존 스크롤바 보정 기능
 function updateScrollbarWidth() {
     if (document.querySelector("dialog[open]")) return;
 
@@ -35,5 +41,4 @@ function updateScrollbarWidth() {
 
 window.addEventListener("load", updateScrollbarWidth);
 window.addEventListener("resize", updateScrollbarWidth);
-
 document.addEventListener("click", updateScrollbarWidth, true);
