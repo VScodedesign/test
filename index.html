@@ -5,7 +5,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PF</title>
-    <link rel="stylesheet" as="style" crossorigin  href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" as="style" crossorigin
+        href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
     <link rel="shortcut icon" href="images/favicon.svg" type="image/x-icon">
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
@@ -46,57 +50,115 @@
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트"
+                                onclick="this.nextElementSibling.showModal()">
+
+                            <dialog onclick="this.close()">
+                                <img src="images/illust/26.09.28-3-월.jpg">
+                            </dialog>
+                        </div>
+
+                        <span>작품명</span>
+                    </li>
+
+                    <li>
+                        <div class="divbox">
+
+                            <img src="https://img.youtube.com/vi/JzxVtpFEsQM/maxresdefault.jpg"
+                                onclick="openVideoPopup()">
+
+                            <dialog id="videoPopup">
+
+                                <button class="video-close" onclick="closeVideoPopup()">
+                                    <i class="fa-solid fa-xmark"></i>
+                                </button>
+
+                                <iframe data-src="https://www.youtube.com/embed/JzxVtpFEsQM"
+                                    title="YouTube video player" allow="autoplay; encrypted-media; picture-in-picture"
+                                    allowfullscreen>
+                                </iframe>
+
+                            </dialog>
+
                         </div>
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트"
+                                onclick="this.nextElementSibling.showModal()">
+
+                            <dialog onclick="this.close()">
+                                <img src="images/illust/26.09.28-3-월.jpg">
+                            </dialog>
                         </div>
+
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트"
+                                onclick="this.nextElementSibling.showModal()">
+
+                            <dialog onclick="this.close()">
+                                <img src="images/illust/26.09.28-3-월.jpg">
+                            </dialog>
                         </div>
+
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트"
+                                onclick="this.nextElementSibling.showModal()">
+
+                            <dialog onclick="this.close()">
+                                <img src="images/illust/26.09.28-3-월.jpg">
+                            </dialog>
                         </div>
+
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트"
+                                onclick="this.nextElementSibling.showModal()">
+
+                            <dialog onclick="this.close()">
+                                <img src="images/illust/26.09.28-3-월.jpg">
+                            </dialog>
                         </div>
+
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트"
+                                onclick="this.nextElementSibling.showModal()">
+
+                            <dialog onclick="this.close()">
+                                <img src="images/illust/26.09.28-3-월.jpg">
+                            </dialog>
                         </div>
+
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
-                        </div>
-                        <span>작품명</span>
-                    </li>
+                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트"
+                                onclick="this.nextElementSibling.showModal()">
 
-                    <li>
-                        <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+                            <dialog onclick="this.close()">
+                                <img src="images/illust/26.09.28-3-월.jpg">
+                            </dialog>
                         </div>
+
                         <span>작품명</span>
                     </li>
                 </ul>
@@ -114,57 +176,105 @@
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트"
+                                onclick="this.nextElementSibling.showModal()">
+
+                            <dialog onclick="this.close()">
+                                <img src="images/illust/26.09.28-3-월.jpg">
+                            </dialog>
                         </div>
+
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트"
+                                onclick="this.nextElementSibling.showModal()">
+
+                            <dialog onclick="this.close()">
+                                <img src="images/illust/26.09.28-3-월.jpg">
+                            </dialog>
                         </div>
+
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트"
+                                onclick="this.nextElementSibling.showModal()">
+
+                            <dialog onclick="this.close()">
+                                <img src="images/illust/26.09.28-3-월.jpg">
+                            </dialog>
                         </div>
+
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트"
+                                onclick="this.nextElementSibling.showModal()">
+
+                            <dialog onclick="this.close()">
+                                <img src="images/illust/26.09.28-3-월.jpg">
+                            </dialog>
                         </div>
+
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트"
+                                onclick="this.nextElementSibling.showModal()">
+
+                            <dialog onclick="this.close()">
+                                <img src="images/illust/26.09.28-3-월.jpg">
+                            </dialog>
                         </div>
+
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트"
+                                onclick="this.nextElementSibling.showModal()">
+
+                            <dialog onclick="this.close()">
+                                <img src="images/illust/26.09.28-3-월.jpg">
+                            </dialog>
                         </div>
+
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트"
+                                onclick="this.nextElementSibling.showModal()">
+
+                            <dialog onclick="this.close()">
+                                <img src="images/illust/26.09.28-3-월.jpg">
+                            </dialog>
                         </div>
+
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트"
+                                onclick="this.nextElementSibling.showModal()">
+
+                            <dialog onclick="this.close()">
+                                <img src="images/illust/26.09.28-3-월.jpg">
+                            </dialog>
                         </div>
+
                         <span>작품명</span>
                     </li>
                 </ul>
@@ -182,57 +292,105 @@
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트"
+                                onclick="this.nextElementSibling.showModal()">
+
+                            <dialog onclick="this.close()">
+                                <img src="images/illust/26.09.28-3-월.jpg">
+                            </dialog>
                         </div>
+
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트"
+                                onclick="this.nextElementSibling.showModal()">
+
+                            <dialog onclick="this.close()">
+                                <img src="images/illust/26.09.28-3-월.jpg">
+                            </dialog>
                         </div>
+
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트"
+                                onclick="this.nextElementSibling.showModal()">
+
+                            <dialog onclick="this.close()">
+                                <img src="images/illust/26.09.28-3-월.jpg">
+                            </dialog>
                         </div>
+
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트"
+                                onclick="this.nextElementSibling.showModal()">
+
+                            <dialog onclick="this.close()">
+                                <img src="images/illust/26.09.28-3-월.jpg">
+                            </dialog>
                         </div>
+
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트"
+                                onclick="this.nextElementSibling.showModal()">
+
+                            <dialog onclick="this.close()">
+                                <img src="images/illust/26.09.28-3-월.jpg">
+                            </dialog>
                         </div>
+
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트"
+                                onclick="this.nextElementSibling.showModal()">
+
+                            <dialog onclick="this.close()">
+                                <img src="images/illust/26.09.28-3-월.jpg">
+                            </dialog>
                         </div>
+
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트"
+                                onclick="this.nextElementSibling.showModal()">
+
+                            <dialog onclick="this.close()">
+                                <img src="images/illust/26.09.28-3-월.jpg">
+                            </dialog>
                         </div>
+
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트"
+                                onclick="this.nextElementSibling.showModal()">
+
+                            <dialog onclick="this.close()">
+                                <img src="images/illust/26.09.28-3-월.jpg">
+                            </dialog>
                         </div>
+
                         <span>작품명</span>
                     </li>
                 </ul>
@@ -242,65 +400,112 @@
                 </div>
 
             </section>
-
             <section id="web">
-                <h2>Web</h2>
+                <h2>web</h2>
 
                 <ul>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트"
+                                onclick="this.nextElementSibling.showModal()">
+
+                            <dialog onclick="this.close()">
+                                <img src="images/illust/26.09.28-3-월.jpg">
+                            </dialog>
                         </div>
+
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트"
+                                onclick="this.nextElementSibling.showModal()">
+
+                            <dialog onclick="this.close()">
+                                <img src="images/illust/26.09.28-3-월.jpg">
+                            </dialog>
                         </div>
+
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트"
+                                onclick="this.nextElementSibling.showModal()">
+
+                            <dialog onclick="this.close()">
+                                <img src="images/illust/26.09.28-3-월.jpg">
+                            </dialog>
                         </div>
+
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트"
+                                onclick="this.nextElementSibling.showModal()">
+
+                            <dialog onclick="this.close()">
+                                <img src="images/illust/26.09.28-3-월.jpg">
+                            </dialog>
                         </div>
+
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트"
+                                onclick="this.nextElementSibling.showModal()">
+
+                            <dialog onclick="this.close()">
+                                <img src="images/illust/26.09.28-3-월.jpg">
+                            </dialog>
                         </div>
+
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트"
+                                onclick="this.nextElementSibling.showModal()">
+
+                            <dialog onclick="this.close()">
+                                <img src="images/illust/26.09.28-3-월.jpg">
+                            </dialog>
                         </div>
+
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트"
+                                onclick="this.nextElementSibling.showModal()">
+
+                            <dialog onclick="this.close()">
+                                <img src="images/illust/26.09.28-3-월.jpg">
+                            </dialog>
                         </div>
+
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트"
+                                onclick="this.nextElementSibling.showModal()">
+
+                            <dialog onclick="this.close()">
+                                <img src="images/illust/26.09.28-3-월.jpg">
+                            </dialog>
                         </div>
+
                         <span>작품명</span>
                     </li>
                 </ul>
@@ -318,56 +523,184 @@
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+
+                            <img src="https://img.youtube.com/vi/JzxVtpFEsQM/maxresdefault.jpg"
+                                onclick="openVideoPopup()">
+
+                            <dialog id="videoPopup">
+
+                                <button class="video-close" onclick="closeVideoPopup()">
+                                    <i class="fa-solid fa-xmark"></i>
+                                </button>
+
+                                <iframe data-src="https://www.youtube.com/embed/JzxVtpFEsQM"
+                                    title="YouTube video player" allow="autoplay; encrypted-media; picture-in-picture"
+                                    allowfullscreen>
+                                </iframe>
+
+                            </dialog>
+
                         </div>
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+
+                            <img src="https://img.youtube.com/vi/JzxVtpFEsQM/maxresdefault.jpg"
+                                onclick="openVideoPopup()">
+
+                            <dialog id="videoPopup">
+
+                                <button class="video-close" onclick="closeVideoPopup()">
+                                    <i class="fa-solid fa-xmark"></i>
+                                </button>
+
+                                <iframe data-src="https://www.youtube.com/embed/JzxVtpFEsQM"
+                                    title="YouTube video player" allow="autoplay; encrypted-media; picture-in-picture"
+                                    allowfullscreen>
+                                </iframe>
+
+                            </dialog>
+
                         </div>
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+
+                            <img src="https://img.youtube.com/vi/JzxVtpFEsQM/maxresdefault.jpg"
+                                onclick="openVideoPopup()">
+
+                            <dialog id="videoPopup">
+
+                                <button class="video-close" onclick="closeVideoPopup()">
+                                    <i class="fa-solid fa-xmark"></i>
+                                </button>
+
+                                <iframe data-src="https://www.youtube.com/embed/JzxVtpFEsQM"
+                                    title="YouTube video player" allow="autoplay; encrypted-media; picture-in-picture"
+                                    allowfullscreen>
+                                </iframe>
+
+                            </dialog>
+
                         </div>
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+
+                            <img src="https://img.youtube.com/vi/JzxVtpFEsQM/maxresdefault.jpg"
+                                onclick="openVideoPopup()">
+
+                            <dialog id="videoPopup">
+
+                                <button class="video-close" onclick="closeVideoPopup()">
+                                    <i class="fa-solid fa-xmark"></i>
+                                </button>
+
+                                <iframe data-src="https://www.youtube.com/embed/JzxVtpFEsQM"
+                                    title="YouTube video player" allow="autoplay; encrypted-media; picture-in-picture"
+                                    allowfullscreen>
+                                </iframe>
+
+                            </dialog>
+
                         </div>
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+
+                            <img src="https://img.youtube.com/vi/JzxVtpFEsQM/maxresdefault.jpg"
+                                onclick="openVideoPopup()">
+
+                            <dialog id="videoPopup">
+
+                                <button class="video-close" onclick="closeVideoPopup()">
+                                    <i class="fa-solid fa-xmark"></i>
+                                </button>
+
+                                <iframe data-src="https://www.youtube.com/embed/JzxVtpFEsQM"
+                                    title="YouTube video player" allow="autoplay; encrypted-media; picture-in-picture"
+                                    allowfullscreen>
+                                </iframe>
+
+                            </dialog>
+
                         </div>
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+
+                            <img src="https://img.youtube.com/vi/JzxVtpFEsQM/maxresdefault.jpg"
+                                onclick="openVideoPopup()">
+
+                            <dialog id="videoPopup">
+
+                                <button class="video-close" onclick="closeVideoPopup()">
+                                    <i class="fa-solid fa-xmark"></i>
+                                </button>
+
+                                <iframe data-src="https://www.youtube.com/embed/JzxVtpFEsQM"
+                                    title="YouTube video player" allow="autoplay; encrypted-media; picture-in-picture"
+                                    allowfullscreen>
+                                </iframe>
+
+                            </dialog>
+
                         </div>
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+
+                            <img src="https://img.youtube.com/vi/JzxVtpFEsQM/maxresdefault.jpg"
+                                onclick="openVideoPopup()">
+
+                            <dialog id="videoPopup">
+
+                                <button class="video-close" onclick="closeVideoPopup()">
+                                    <i class="fa-solid fa-xmark"></i>
+                                </button>
+
+                                <iframe data-src="https://www.youtube.com/embed/JzxVtpFEsQM"
+                                    title="YouTube video player" allow="autoplay; encrypted-media; picture-in-picture"
+                                    allowfullscreen>
+                                </iframe>
+
+                            </dialog>
+
                         </div>
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+
+                            <img src="https://img.youtube.com/vi/JzxVtpFEsQM/maxresdefault.jpg"
+                                onclick="openVideoPopup()">
+
+                            <dialog id="videoPopup">
+
+                                <button class="video-close" onclick="closeVideoPopup()">
+                                    <i class="fa-solid fa-xmark"></i>
+                                </button>
+
+                                <iframe data-src="https://www.youtube.com/embed/JzxVtpFEsQM"
+                                    title="YouTube video player" allow="autoplay; encrypted-media; picture-in-picture"
+                                    allowfullscreen>
+                                </iframe>
+
+                            </dialog>
+
                         </div>
                         <span>작품명</span>
                     </li>
@@ -386,61 +719,188 @@
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+
+                            <img src="https://img.youtube.com/vi/JzxVtpFEsQM/maxresdefault.jpg"
+                                onclick="openVideoPopup()">
+
+                            <dialog id="videoPopup">
+
+                                <button class="video-close" onclick="closeVideoPopup()">
+                                    <i class="fa-solid fa-xmark"></i>
+                                </button>
+
+                                <iframe data-src="https://www.youtube.com/embed/JzxVtpFEsQM"
+                                    title="YouTube video player" allow="autoplay; encrypted-media; picture-in-picture"
+                                    allowfullscreen>
+                                </iframe>
+
+                            </dialog>
+
                         </div>
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+
+                            <img src="https://img.youtube.com/vi/JzxVtpFEsQM/maxresdefault.jpg"
+                                onclick="openVideoPopup()">
+
+                            <dialog id="videoPopup">
+
+                                <button class="video-close" onclick="closeVideoPopup()">
+                                    <i class="fa-solid fa-xmark"></i>
+                                </button>
+
+                                <iframe data-src="https://www.youtube.com/embed/JzxVtpFEsQM"
+                                    title="YouTube video player" allow="autoplay; encrypted-media; picture-in-picture"
+                                    allowfullscreen>
+                                </iframe>
+
+                            </dialog>
+
                         </div>
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+
+                            <img src="https://img.youtube.com/vi/JzxVtpFEsQM/maxresdefault.jpg"
+                                onclick="openVideoPopup()">
+
+                            <dialog id="videoPopup">
+
+                                <button class="video-close" onclick="closeVideoPopup()">
+                                    <i class="fa-solid fa-xmark"></i>
+                                </button>
+
+                                <iframe data-src="https://www.youtube.com/embed/JzxVtpFEsQM"
+                                    title="YouTube video player" allow="autoplay; encrypted-media; picture-in-picture"
+                                    allowfullscreen>
+                                </iframe>
+
+                            </dialog>
+
                         </div>
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+
+                            <img src="https://img.youtube.com/vi/JzxVtpFEsQM/maxresdefault.jpg"
+                                onclick="openVideoPopup()">
+
+                            <dialog id="videoPopup">
+
+                                <button class="video-close" onclick="closeVideoPopup()">
+                                    <i class="fa-solid fa-xmark"></i>
+                                </button>
+
+                                <iframe data-src="https://www.youtube.com/embed/JzxVtpFEsQM"
+                                    title="YouTube video player" allow="autoplay; encrypted-media; picture-in-picture"
+                                    allowfullscreen>
+                                </iframe>
+
+                            </dialog>
+
                         </div>
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+
+                            <img src="https://img.youtube.com/vi/JzxVtpFEsQM/maxresdefault.jpg"
+                                onclick="openVideoPopup()">
+
+                            <dialog id="videoPopup">
+
+                                <button class="video-close" onclick="closeVideoPopup()">
+                                    <i class="fa-solid fa-xmark"></i>
+                                </button>
+
+                                <iframe data-src="https://www.youtube.com/embed/JzxVtpFEsQM"
+                                    title="YouTube video player" allow="autoplay; encrypted-media; picture-in-picture"
+                                    allowfullscreen>
+                                </iframe>
+
+                            </dialog>
+
                         </div>
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+
+                            <img src="https://img.youtube.com/vi/JzxVtpFEsQM/maxresdefault.jpg"
+                                onclick="openVideoPopup()">
+
+                            <dialog id="videoPopup">
+
+                                <button class="video-close" onclick="closeVideoPopup()">
+                                    <i class="fa-solid fa-xmark"></i>
+                                </button>
+
+                                <iframe data-src="https://www.youtube.com/embed/JzxVtpFEsQM"
+                                    title="YouTube video player" allow="autoplay; encrypted-media; picture-in-picture"
+                                    allowfullscreen>
+                                </iframe>
+
+                            </dialog>
+
                         </div>
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+
+                            <img src="https://img.youtube.com/vi/JzxVtpFEsQM/maxresdefault.jpg"
+                                onclick="openVideoPopup()">
+
+                            <dialog id="videoPopup">
+
+                                <button class="video-close" onclick="closeVideoPopup()">
+                                    <i class="fa-solid fa-xmark"></i>
+                                </button>
+
+                                <iframe data-src="https://www.youtube.com/embed/JzxVtpFEsQM"
+                                    title="YouTube video player" allow="autoplay; encrypted-media; picture-in-picture"
+                                    allowfullscreen>
+                                </iframe>
+
+                            </dialog>
+
                         </div>
                         <span>작품명</span>
                     </li>
 
                     <li>
                         <div class="divbox">
-                            <img src="images/illust/26.09.28-3-월.jpg" alt="일러스트">
+
+                            <img src="https://img.youtube.com/vi/JzxVtpFEsQM/maxresdefault.jpg"
+                                onclick="openVideoPopup()">
+
+                            <dialog id="videoPopup">
+
+                                <button class="video-close" onclick="closeVideoPopup()">
+                                    <i class="fa-solid fa-xmark"></i>
+                                </button>
+
+                                <iframe data-src="https://www.youtube.com/embed/JzxVtpFEsQM"
+                                    title="YouTube video player" allow="autoplay; encrypted-media; picture-in-picture"
+                                    allowfullscreen>
+                                </iframe>
+
+                            </dialog>
+
                         </div>
                         <span>작품명</span>
                     </li>
                 </ul>
-
                 <div class="more-button-wrap">
                     <a href="part/after.html">more</a>
                 </div>
